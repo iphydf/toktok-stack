@@ -685,7 +685,7 @@ use_repo(
 bazel_dep(name = "rules_qt", version = "0.0.8")
 git_override(
     module_name = "rules_qt",
-    commit = "d418d9ad2cd9da3785a5f748f72783bc4b4f80f7",
+    commit = "479608ea54d6176783e9908c16b1834bfff03af9",
     remote = "https://github.com/iphydf/rules_qt6.git",
 )
 
