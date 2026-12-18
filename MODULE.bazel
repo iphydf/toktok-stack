@@ -294,6 +294,32 @@ crate.spec(
     version = "0.22.1",
 )
 crate.spec(
+    git = "https://github.com/project-blinc/Blinc",
+    package = "blinc_animation",
+    rev = "6dcf5a76ce15faa0a630f4677a3cbb1eaa6d7e3d",
+)
+crate.spec(
+    features = ["dialogs"],
+    git = "https://github.com/project-blinc/Blinc",
+    package = "blinc_app",
+    rev = "6dcf5a76ce15faa0a630f4677a3cbb1eaa6d7e3d",
+)
+crate.spec(
+    git = "https://github.com/project-blinc/Blinc",
+    package = "blinc_core",
+    rev = "6dcf5a76ce15faa0a630f4677a3cbb1eaa6d7e3d",
+)
+crate.spec(
+    git = "https://github.com/project-blinc/Blinc",
+    package = "blinc_layout",
+    rev = "6dcf5a76ce15faa0a630f4677a3cbb1eaa6d7e3d",
+)
+crate.spec(
+    git = "https://github.com/project-blinc/Blinc",
+    package = "blinc_theme",
+    rev = "6dcf5a76ce15faa0a630f4677a3cbb1eaa6d7e3d",
+)
+crate.spec(
     features = ["serde"],
     package = "chrono",
     version = "0.4.42",
@@ -306,6 +332,10 @@ crate.spec(
     features = ["derive"],
     package = "clap",
     version = "4.5.53",
+)
+crate.spec(
+    package = "cpal",
+    version = "0.18.2",
 )
 crate.spec(
     package = "criterion",
@@ -331,6 +361,15 @@ crate.spec(
 crate.spec(
     package = "hex",
     version = "0.4.3",
+)
+crate.spec(
+    default_features = False,
+    features = [
+        "jpeg",
+        "png",
+    ],
+    package = "image",
+    version = "0.25.10",
 )
 crate.spec(
     package = "indexmap",
@@ -452,6 +491,27 @@ crate.spec(
 crate.spec(
     package = "unicode-width",
     version = "0.2.2",
+)
+crate.spec(
+    package = "v4l",
+    version = "0.14.0",
+)
+crate.annotation(
+    crate = "alsa-sys",
+    gen_build_script = "off",
+    # In place of the build script's link instruction.
+    rustc_flags = ["-ldylib=asound"],
+    deps = ["@@//third_party:asound"],
+)
+crate.annotation(
+    crate = "v4l2-sys-mit",
+    gen_build_script = "off",
+    override_target_lib = "@@//third_party/v4l2:v4l2_sys_mit",
+)
+crate.annotation(
+    crate = "wayland-sys",
+    gen_build_script = "off",
+    deps = ["@@//third_party:wayland"],
 )
 crate.from_specs(
     host_tools = "@nixpkgs_rust//:BUILD.bazel",
@@ -672,6 +732,7 @@ use_repo(
     "typeshed",
     "typing_extensions",
     "urllib3",
+    "wayland",
     "weechat",
     "wine",
     "x11",

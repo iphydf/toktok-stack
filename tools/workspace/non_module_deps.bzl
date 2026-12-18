@@ -622,6 +622,13 @@ filegroup(name = "bin", srcs = ["bin/yasm"])
     )
 
     nixpkgs_package(
+        name = "wayland",
+        attribute_path = "wayland",
+        build_file = "//third_party:wayland.BUILD",
+        repository = "@nixpkgs",
+    )
+
+    nixpkgs_package(
         name = "x11.out",
         attribute_path = "libx11.out",
         repository = "@nixpkgs",
