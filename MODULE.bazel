@@ -297,38 +297,39 @@ crate.spec(
 # TODO(iphydf): Switch to upstream once https://github.com/project-blinc/Blinc/pull/99,
 # https://github.com/project-blinc/Blinc/pull/100,
 # https://github.com/project-blinc/Blinc/pull/101,
-# https://github.com/project-blinc/Blinc/pull/102 and
-# https://github.com/project-blinc/Blinc/pull/103 are in.
+# https://github.com/project-blinc/Blinc/pull/102,
+# https://github.com/project-blinc/Blinc/pull/103 and
+# https://github.com/project-blinc/Blinc/pull/104 are in.
 crate.spec(
     git = "https://github.com/iphydf/Blinc",
     package = "blinc_animation",
-    rev = "8c1eb162d8cdb3ca989b6639cfd7d1c47292879f",
+    rev = "addb26845fd737f9ee1ae81401e1f0155b0420e1",
 )
 crate.spec(
     features = ["dialogs"],
     git = "https://github.com/iphydf/Blinc",
     package = "blinc_app",
-    rev = "8c1eb162d8cdb3ca989b6639cfd7d1c47292879f",
+    rev = "addb26845fd737f9ee1ae81401e1f0155b0420e1",
 )
 crate.spec(
     git = "https://github.com/iphydf/Blinc",
     package = "blinc_core",
-    rev = "8c1eb162d8cdb3ca989b6639cfd7d1c47292879f",
+    rev = "addb26845fd737f9ee1ae81401e1f0155b0420e1",
 )
 crate.spec(
     git = "https://github.com/iphydf/Blinc",
     package = "blinc_icons",
-    rev = "8c1eb162d8cdb3ca989b6639cfd7d1c47292879f",
+    rev = "addb26845fd737f9ee1ae81401e1f0155b0420e1",
 )
 crate.spec(
     git = "https://github.com/iphydf/Blinc",
     package = "blinc_layout",
-    rev = "8c1eb162d8cdb3ca989b6639cfd7d1c47292879f",
+    rev = "addb26845fd737f9ee1ae81401e1f0155b0420e1",
 )
 crate.spec(
     git = "https://github.com/iphydf/Blinc",
     package = "blinc_theme",
-    rev = "8c1eb162d8cdb3ca989b6639cfd7d1c47292879f",
+    rev = "addb26845fd737f9ee1ae81401e1f0155b0420e1",
 )
 crate.spec(
     features = ["serde"],
