@@ -1,0 +1,31 @@
+load("@rules_python//python:defs.bzl", "py_binary", "py_test")
+load("//third_party/python:build_defs.bzl", "mypy_test")
+
+py_binary(
+    name = "install",
+    srcs = ["install.py"],
+    imports = ["."],
+    visibility = ["//visibility:public"],
+)
+
+py_test(
+    name = "install_test",
+    size = "small",
+    srcs = ["install_test.py"],
+    deps = [":install"],
+)
+
+py_binary(
+    name = "package",
+    srcs = ["package.py"],
+    visibility = ["//visibility:public"],
+)
+
+mypy_test(
+    name = "mypy_test",
+    srcs = [
+        "install.py",
+        "install_test.py",
+        "package.py",
+    ],
+)
